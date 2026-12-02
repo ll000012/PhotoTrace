@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">原相机</string>
+    <string name="perm_need">需要相机与定位权限才能记录完整拍摄信息</string>
+</resources>
